@@ -13,7 +13,7 @@ public class PlayerHurt : MonoBehaviour
     public void Hurt()
     {
         // 扣血
-        if (player.currHp <= 0) 
+        if (player.currHp <= 0)
             return;
         
         player.currHp--;

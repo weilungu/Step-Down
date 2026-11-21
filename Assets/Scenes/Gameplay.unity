@@ -897,7 +897,7 @@ MonoBehaviour:
   - {fileID: 1585088428}
   - {fileID: 127722592}
   - {fileID: 132057700}
-  frequency: 10
+  frequency: 15
 --- !u!1 &919977924
 GameObject:
   m_ObjectHideFlags: 0
