@@ -7,7 +7,6 @@ public class PlatformController : MonoBehaviour
     PlatformRise rise;
     Destroyer destroyer;
     
-    
     // === Life Cycle === //
     void Awake()
     {
@@ -17,10 +16,7 @@ public class PlatformController : MonoBehaviour
 
     void Update()
     {
-        // platform rise
         rise.Rising();
-        
-        // platform destroyed
         destroyer.DestroyAtHeight(isPositive: true);
     }
 }

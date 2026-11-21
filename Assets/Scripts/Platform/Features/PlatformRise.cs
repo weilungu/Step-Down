@@ -2,8 +2,6 @@ using UnityEngine;
 
 public class PlatformRise : MonoBehaviour
 {
-    // PlatformRise
-
     [SerializeField, Range(0f, 10f)] float speed = 1f;
 
     // === API === //
