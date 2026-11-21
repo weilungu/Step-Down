@@ -1360,6 +1360,16 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1119357162 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3216471024772020758, guid: a64965934ff28ee43b183cc6ea1e977e, type: 3}
+  m_PrefabInstance: {fileID: 460988317}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1124247451 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3216471024772020758, guid: a64965934ff28ee43b183cc6ea1e977e, type: 3}
+  m_PrefabInstance: {fileID: 213516192}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1170946932
 GameObject:
   m_ObjectHideFlags: 0
@@ -1847,8 +1857,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   hpBar:
   - {fileID: 1646098184}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 1119357162}
+  - {fileID: 1124247451}
   currHp: 0
   maxHp: 0
   currPlatform: {fileID: 0}

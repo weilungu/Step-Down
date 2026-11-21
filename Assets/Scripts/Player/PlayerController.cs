@@ -9,11 +9,10 @@ public class PlayerController : MonoBehaviour
     
     // Inspector Values
     public GameObject[] hpBar;
-    public int currHp, maxHp;
     
-    // Public Values
-    [HideInInspector]
-    public GameObject currPlatform;
+    // Hide In Inspector
+    [HideInInspector] public int currHp, maxHp;
+    [HideInInspector] public GameObject currPlatform;
     
     // === Life Cycle === //
     void Awake()
