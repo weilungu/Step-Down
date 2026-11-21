@@ -9,7 +9,7 @@ public class Platform : MonoBehaviour
     protected PlayerHeal heal;
     
     // Private Values
-    bool onPlatform;
+    bool playerOnPlatform;
     
     // === Events === //
     void OnCollisionEnter2D(Collision2D other)
@@ -22,11 +22,11 @@ public class Platform : MonoBehaviour
             heal = other.gameObject.GetComponent<PlayerHeal>();
             
             // Logics
-            onPlatform = other.contacts[0].normal == Vector2.down;
-            player.currPlatform = gameObject;
+            playerOnPlatform = other.contacts[0].normal == Vector2.down;
+            if (!playerOnPlatform) return;
             
-            if (onPlatform)
-                Features();
+            player.currPlatform = gameObject;
+            Features();
         }
     }
     
