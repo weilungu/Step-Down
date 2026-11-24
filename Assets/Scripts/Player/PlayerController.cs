@@ -6,6 +6,7 @@ public class PlayerController : MonoBehaviour
     // Components
     PlayerMovement move;
     Destroyer destroyer;
+    PlayerHurt hurt;
     
     // Inspector Values
     public GameObject[] hpBar;
@@ -18,6 +19,7 @@ public class PlayerController : MonoBehaviour
     void Awake()
     {
         move = GetComponent<PlayerMovement>();
+        hurt = GetComponent<PlayerHurt>();
         destroyer = GetComponent<Destroyer>();
     }
 
@@ -47,6 +49,7 @@ public class PlayerController : MonoBehaviour
 
             platformCollider.enabled = false;
             
+            hurt.Hurt();
             print("Collision Ceiling");
         }
     }
