@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b312ad4aee857a24f8807dd61e4c5027
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - landClip: {fileID: 8300000, guid: f72c55d7162f28047bb837d009ae9be5, type: 3}
+  - jumpClip: {fileID: 8300000, guid: 4756270d4a5cbbb46bb45d1d4363443f, type: 3}
+  - hurtOnCeilingSpikeClip: {fileID: 8300000, guid: dddeb060eeeb37b459cafbfb7541825f, type: 3}
+  - hurtOnPlatformSpikeClip: {fileID: 8300000, guid: 0950a3004b2c06041804bb519064b86b, type: 3}
+  - yellClip: {fileID: 8300000, guid: 4119e00ca08074a49b55660fdfecd037, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
