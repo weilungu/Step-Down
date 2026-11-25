@@ -20,19 +20,19 @@ public class PlayerAudio : MonoBehaviour
         audio = GetComponent<AudioSource>();
     }
     
-    // === Methods === //
-    void PlayLandClip()
+    // === API === //
+    public void PlayLandClip()
     => audio.PlayOneShot(landClip);
     
-    void PlayJumpClip()
+    public void PlayJumpClip()
     => audio.PlayOneShot(jumpClip);
     
-    void PlayHurtOnCeilingSpikeClip()
+    public void PlayHurtOnCeilingSpikeClip()
     => audio.PlayOneShot(hurtOnCeilingSpikeClip);
     
-    void PlayHurtOnPlatformSpikeClip()
+    public void PlayHurtOnPlatformSpikeClip()
     => audio.PlayOneShot(hurtOnPlatformSpikeClip);
     
-    void PlayYellClip()
+    public void PlayYellClip()
     => audio.PlayOneShot(yellClip);
 }

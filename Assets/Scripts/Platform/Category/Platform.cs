@@ -7,6 +7,7 @@ public class Platform : MonoBehaviour
     protected PlayerController player;
     protected PlayerHurt hurt;
     protected PlayerHeal heal;
+    protected new PlayerAudio audio;
     
     // Private Values
     bool playerOnPlatform;
@@ -16,10 +17,8 @@ public class Platform : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Player"))
         {
-            // Components
-            player = other.gameObject.GetComponent<PlayerController>();
-            hurt = other.gameObject.GetComponent<PlayerHurt>();
-            heal = other.gameObject.GetComponent<PlayerHeal>();
+            GameObject playerObj = other.gameObject;
+            Components(playerObj);
             
             // Logics
             playerOnPlatform = other.contacts[0].normal == Vector2.down;
@@ -30,10 +29,18 @@ public class Platform : MonoBehaviour
         }
     }
     
-    
     // === Inheritance === //
     protected virtual void Features()
     {
         heal.Heal();
+    }
+    
+    // === Methods === //
+    void Components(GameObject playerObj)
+    {
+        player = playerObj.GetComponentInChildren<PlayerController>();
+        hurt = playerObj.GetComponent<PlayerHurt>();
+        heal = playerObj.GetComponent<PlayerHeal>();
+        audio = playerObj.GetComponent<PlayerAudio>();
     }
 }
