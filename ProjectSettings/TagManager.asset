@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Platform
   - Ceiling
+  - AudioManager
   layers:
   - Default
   - TransparentFX

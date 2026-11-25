@@ -7,7 +7,7 @@ public class Platform : MonoBehaviour
     protected PlayerController player;
     protected PlayerHurt hurt;
     protected PlayerHeal heal;
-    protected new PlayerAudio audio;
+    protected new AudioManager audio;
     
     // Private Values
     bool playerOnPlatform;
@@ -41,6 +41,7 @@ public class Platform : MonoBehaviour
         player = playerObj.GetComponentInChildren<PlayerController>();
         hurt = playerObj.GetComponent<PlayerHurt>();
         heal = playerObj.GetComponent<PlayerHeal>();
-        audio = playerObj.GetComponentInChildren<PlayerAudio>();
+        audio = GameObject.FindWithTag("AudioManager")
+            .GetComponent<AudioManager>();
     }
 }

@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public class PlayerAudio : MonoBehaviour
+public class AudioManager : MonoBehaviour
 {
     // Components
     new AudioSource audio;

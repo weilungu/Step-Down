@@ -997,7 +997,7 @@ Transform:
   - {fileID: 1347243241}
   m_Father: {fileID: 789171837}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &951579560
+--- !u!1 &986508261
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1005,38 +1005,23 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 951579561}
-  - component: {fileID: 951579562}
-  - component: {fileID: 951579563}
+  - component: {fileID: 986508263}
+  - component: {fileID: 986508262}
+  - component: {fileID: 986508264}
   m_Layer: 0
-  m_Name: Audio
-  m_TagString: Untagged
+  m_Name: AudioManager
+  m_TagString: AudioManager
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &951579561
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 951579560}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1665657814}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!82 &951579562
+--- !u!82 &986508262
 AudioSource:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 951579560}
+  m_GameObject: {fileID: 986508261}
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
@@ -1127,18 +1112,33 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!114 &951579563
+--- !u!4 &986508263
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986508261}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &986508264
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 951579560}
+  m_GameObject: {fileID: 986508261}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b312ad4aee857a24f8807dd61e4c5027, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerAudio
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   landClip: {fileID: 8300000, guid: f72c55d7162f28047bb837d009ae9be5, type: 3}
   jumpClip: {fileID: 8300000, guid: 4756270d4a5cbbb46bb45d1d4363443f, type: 3}
   hurtOnCeilingSpikeClip: {fileID: 8300000, guid: dddeb060eeeb37b459cafbfb7541825f, type: 3}
@@ -1722,7 +1722,6 @@ Transform:
   m_Children:
   - {fileID: 1654481435}
   - {fileID: 936718488}
-  - {fileID: 951579561}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &1665657818
@@ -2323,3 +2322,4 @@ SceneRoots:
   - {fileID: 1295985166}
   - {fileID: 1968991259}
   - {fileID: 437976617}
+  - {fileID: 986508263}

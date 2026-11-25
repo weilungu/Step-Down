@@ -7,7 +7,7 @@ public class PlayerController : MonoBehaviour
     PlayerMovement move;
     Destroyer destroyer;
     PlayerHurt hurt;
-    new PlayerAudio audio;
+    new AudioManager audio;
     
     // Inspector Values
     public GameObject[] hpBar;
@@ -22,7 +22,8 @@ public class PlayerController : MonoBehaviour
         move = GetComponent<PlayerMovement>();
         hurt = GetComponent<PlayerHurt>();
         destroyer = GetComponent<Destroyer>();
-        audio = GetComponentInChildren<PlayerAudio>();
+        audio = GameObject.FindGameObjectWithTag("AudioManager")
+            .GetComponent<AudioManager>();
     }
 
     void Start()
