@@ -8,11 +8,11 @@ public class AudioManager : MonoBehaviour
     
     // Inspector Values
     [Header("Audio Clip")]
-    [SerializeField] AudioClip landClip;
-    [SerializeField] AudioClip jumpClip;
-    [SerializeField] AudioClip hurtOnCeilingSpikeClip;
-    [SerializeField] AudioClip hurtOnPlatformSpikeClip;
-    [SerializeField] AudioClip yellClip;
+    public AudioClip landClip;
+    public AudioClip jumpClip;
+    public AudioClip hurtOnCeilingSpikeClip;
+    public AudioClip hurtOnPlatformSpikeClip;
+    public AudioClip yellClip;
 
     // === Life Cycle === //
     void Awake()
@@ -21,18 +21,6 @@ public class AudioManager : MonoBehaviour
     }
     
     // === API === //
-    public void PlayLandClip()
-    => audio.PlayOneShot(landClip);
-    
-    public void PlayJumpClip()
-    => audio.PlayOneShot(jumpClip);
-    
-    public void PlayHurtOnCeilingSpikeClip()
-    => audio.PlayOneShot(hurtOnCeilingSpikeClip);
-    
-    public void PlayHurtOnPlatformSpikeClip()
-    => audio.PlayOneShot(hurtOnPlatformSpikeClip);
-    
-    public void PlayYellClip()
-    => audio.PlayOneShot(yellClip);
+    public void PlayEffect(AudioClip clip)
+    => audio.PlayOneShot(clip);
 }

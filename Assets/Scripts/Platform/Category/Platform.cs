@@ -15,26 +15,22 @@ public class Platform : MonoBehaviour
     // === Events === //
     void OnCollisionEnter2D(Collision2D other)
     {
-        if (other.gameObject.CompareTag("Player"))
+        GameObject playerObj = other.gameObject;
+        
+        if (playerObj.CompareTag("Player"))
         {
-            GameObject playerObj = other.gameObject;
             Components(playerObj);
             
             // Logics
-            playerOnPlatform = other.contacts[0].normal == Vector2.down;
-            if (!playerOnPlatform) return;
+            playerOnPlatform =
+                other.contacts[0].normal == Vector2.down;
             
+            if (!playerOnPlatform) return;
             player.currPlatform = gameObject;
             Features();
         }
     }
-    
-    // === Inheritance === //
-    protected virtual void Features()
-    {
-        heal.Heal();
-    }
-    
+
     // === Methods === //
     void Components(GameObject playerObj)
     {
@@ -43,5 +39,11 @@ public class Platform : MonoBehaviour
         heal = playerObj.GetComponent<PlayerHeal>();
         audio = GameObject.FindWithTag("AudioManager")
             .GetComponent<AudioManager>();
+    }
+
+    // === Inheritance === //
+    protected virtual void Features()
+    {
+        heal.Heal();
     }
 }
