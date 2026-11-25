@@ -14,5 +14,6 @@ public class Platform_Bouncy : Platform
         
         // Logics
         jump.Jump();
+        audio.PlayJumpClip();
     }
 }

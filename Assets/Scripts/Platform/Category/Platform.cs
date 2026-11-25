@@ -41,6 +41,6 @@ public class Platform : MonoBehaviour
         player = playerObj.GetComponentInChildren<PlayerController>();
         hurt = playerObj.GetComponent<PlayerHurt>();
         heal = playerObj.GetComponent<PlayerHeal>();
-        audio = playerObj.GetComponent<PlayerAudio>();
+        audio = playerObj.GetComponentInChildren<PlayerAudio>();
     }
 }

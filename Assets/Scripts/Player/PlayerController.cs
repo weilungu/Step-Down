@@ -7,6 +7,7 @@ public class PlayerController : MonoBehaviour
     PlayerMovement move;
     Destroyer destroyer;
     PlayerHurt hurt;
+    new PlayerAudio audio;
     
     // Inspector Values
     public GameObject[] hpBar;
@@ -21,6 +22,7 @@ public class PlayerController : MonoBehaviour
         move = GetComponent<PlayerMovement>();
         hurt = GetComponent<PlayerHurt>();
         destroyer = GetComponent<Destroyer>();
+        audio = GetComponentInChildren<PlayerAudio>();
     }
 
     void Start()
@@ -47,9 +49,12 @@ public class PlayerController : MonoBehaviour
             BoxCollider2D platformCollider 
                 = currPlatform.GetComponent<BoxCollider2D>();
 
+            // Logics
             platformCollider.enabled = false;
             
             hurt.Hurt();
+            audio.PlayHurtOnCeilingSpikeClip();
+            
             print("Collision Ceiling");
         }
     }
