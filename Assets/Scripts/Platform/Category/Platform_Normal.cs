@@ -7,6 +7,6 @@ public class Platform_Normal : Platform
     {
         base.Features();
         
-        audio.PlayEffect(audio.landClip);
+        // audio.PlayEffect(audio.landClip);
     }
 }
