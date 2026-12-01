@@ -54,7 +54,7 @@ public class PlayerController : MonoBehaviour
             platformCollider.enabled = false;
             
             hurt.Hurt();
-            // audio.PlayEffect(audio.hurtOnCeilingSpikeClip);
+            audio.PlaySound("Hurt-Ceiling");
             
             print("Collision Ceiling");
         }
